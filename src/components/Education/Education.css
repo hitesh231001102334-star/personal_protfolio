@@ -1,0 +1,85 @@
+.education-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.education-card {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 24px;
+}
+
+.education-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 12px;
+}
+
+.education-degree {
+    font-size: 1.12rem;
+    font-weight: 600;
+    color: var(--text-main);
+    margin-bottom: 4px;
+}
+
+.education-school {
+    font-size: 0.96rem;
+    color: var(--text-secondary);
+}
+
+.education-meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+    flex-shrink: 0;
+}
+
+.education-period {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+}
+
+.education-grade {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--accent);
+    background-color: var(--accent-soft);
+    padding: 3px 10px;
+    border-radius: 4px;
+}
+
+.education-coursework {
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+    padding-top: 12px;
+    border-top: 1px solid var(--border-color);
+}
+
+.education-coursework span {
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+@media (max-width: 640px) {
+    .education-card {
+        padding: 18px;
+    }
+
+    .education-top {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .education-meta {
+        flex-direction: row;
+        align-items: center;
+        gap: 12px;
+    }
+}
