@@ -101,14 +101,6 @@ function Contact() {
                                 </dd>
                             </div>
                             <div className="contact-detail-item">
-                                <dt>Phone</dt>
-                                <dd>
-                                    <a href={`tel:${profile.phone.replace(/\s+/g, "")}`}>
-                                        {profile.phone}
-                                    </a>
-                                </dd>
-                            </div>
-                            <div className="contact-detail-item">
                                 <dt>Location</dt>
                                 <dd>{profile.location}</dd>
                             </div>
@@ -161,9 +153,8 @@ function Contact() {
 
                         {status.text && (
                             <p
-                                className={`contact-status ${
-                                    status.type === "error" ? "is-error" : "is-success"
-                                }`}
+                                className={`contact-status ${status.type === "error" ? "is-error" : "is-success"
+                                    }`}
                                 role="status"
                             >
                                 {status.text}
