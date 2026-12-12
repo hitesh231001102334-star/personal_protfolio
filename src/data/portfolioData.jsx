@@ -38,11 +38,10 @@ export const aboutData = {
 
 export const educationList = [
     {
-        id: "btech-cse",
-        degree: "Bachelor of Technology in Computer Science & Engineering",
-        institution: "Maulana Abul Kalam Azad University of Technology",
+        id: "BCA",
+        degree: "Bachelore of Computer Application",
+        institution: "Techno India University",
         period: "2023 – 2027",
-        grade: "CGPA: 8.6 / 10",
         coursework: "Data Structures, Algorithms, DBMS, Operating Systems, Web Technologies",
     },
     {
@@ -50,7 +49,6 @@ export const educationList = [
         degree: "Higher Secondary (Class XII) — Science",
         institution: "West Bengal Council of Higher Secondary Education",
         period: "2021 – 2023",
-        grade: "89.4%",
         coursework: "Physics, Chemistry, Mathematics, Computer Science",
     },
     {
@@ -58,7 +56,6 @@ export const educationList = [
         degree: "Secondary Examination (Class X)",
         institution: "West Bengal Board of Secondary Education",
         period: "2021",
-        grade: "91.2%",
         coursework: "Mathematics, Physical Science, English, Fundamentals of Computing",
     },
 ];
