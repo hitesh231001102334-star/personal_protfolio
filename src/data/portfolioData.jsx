@@ -24,12 +24,12 @@ export const navLinks = [
 
 export const aboutData = {
     paragraphs: [
-        "I am a computer science student and web developer based in Kharagpur, India. I enjoy turning rough ideas into reliable interfaces that load fast and work cleanly across phones, tablets, and desktops.",
+        "I am a Bachelore of Computer Application student and web developer based in Tamluk, India. I enjoy turning rough ideas into reliable interfaces that load fast and work cleanly across phones, tablets, and desktops.",
         "Most of my work revolves around React, JavaScript, and backend fundamentals with Node.js and SQL. Outside coursework, I spend time refining UI details, learning data structures, and building small tools that solve everyday problems.",
     ],
     highlights: [
         { label: "Focus", value: "Frontend & Full-Stack Web" },
-        { label: "Based In", value: "Kharagpur, India" },
+        { label: "Based In", value: "West Bengal, India" },
         { label: "Interests", value: "UI Systems, Databases, Clean Code" },
         { label: "Availability", value: "Open to Internships & Projects" },
     ],
