@@ -2,10 +2,9 @@ import profilePhoto from "../assets/hitesh.jpg";
 
 export const profile = {
     name: "Hitesh Metya",
-    role: "Web Developer & CS Student",
+    role: "Web Developer & BCA Student",
     location: "Tamluk, West Bengal, India",
-    email: "hello@hiteshmetya.com",
-    phone: "+91 98765 43210",
+    email: "hiteshmetya12@gmail.com",
     tagline:
         "I build straightforward, responsive web applications with clean layouts and readable code.",
     photo: profilePhoto,
